@@ -1,0 +1,11 @@
+[Flatpak Ref]
+Title=Mako
+Name=io.github.tommkotzu.Mako
+Branch=stable
+Url=https://tommkotzu.github.io/mako-flatpak/repo/
+SuggestRemoteName=mako
+Homepage=https://tommkotzu.github.io/mako/
+Icon=https://tommkotzu.github.io/mako/media/mako.png
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
+GPGKey=mDMEaxcKNRYJKwYBBAHaRw8BAQdA8i38Y/hrDL1hqTSM/PthLTZgbibOt1MjOmr7fZ9Agdi0F01ha28gRmxhdHBhayByZXBvc2l0b3J5iJAEExYKADgWIQTkpIEuHeHqN7NY9ZUPPmC1KrpocwUCaxcKNQIbAwULCQgHAgYVCgkICwIEFgIDAQIeAQIXgAAKCRAPPmC1Krpoc2BzAQChcYcMJyFyY0Z5hxLU+t+rs2KS1q0iQ+U8CvnYMXrIdAEA02QOcRIhJjhyLMmJRQ3kgDMZpWFb42XK5I7c6Ahudww=
